@@ -1,0 +1,17 @@
+# Changes
+
+Notable changes on ergoscan.me and api.ergoscan.me, newest first.
+
+## December 2026
+- Times in lists and on transaction pages now show their time zone (UTC, UTC+3 …).
+- A block without a reward transaction credits the miner with the fees only.
+- Tokens sorted by holders follow the holder count shown on the page.
+- Rosen Bridge page redesigned, with volume in USD.
+- Transaction pages show the value at the time of the transaction next to today's.
+- API: `globalIndex` on boxes and transactions matches the Ergo node's own index.
+
+## November 2026
+- API: `/api/v1` and `/api/v0` answer on Explorer API paths, so a wallet can point its explorer host at `api.ergoscan.me`.
+- SigmaFi V2 bonds and orders.
+- Network statistics: 30+ charts with CSV export.
+- DeFi section: ErgoDEX, SigmaUSD, Dexy, SigmaFi, Lithos, Duckpools, Gluon, MachinaFi, Off the Grid, Phoenix and Basis.

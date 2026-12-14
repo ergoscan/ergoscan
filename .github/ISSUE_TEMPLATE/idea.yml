@@ -1,0 +1,11 @@
+name: Idea or missing feature
+description: Something you would like ErgoScan or its API to show or do.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help you?
+      description: Tell us what you are trying to do. That matters more than the exact solution.
+    validations:
+      required: true

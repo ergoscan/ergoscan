@@ -1,0 +1,18 @@
+name: Wrong or missing data
+description: A number, a name, a balance or a transaction that does not match the chain.
+labels: [data]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Link
+      description: The page or API request that shows the wrong data.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is shown, and what is right?
+      description: If you can, add where you checked the right value (a node, a wallet, a transaction id).
+    validations:
+      required: true

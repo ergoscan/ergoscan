@@ -1,0 +1,23 @@
+name: Something is broken
+description: A page or an API call does not work as it should.
+labels: [bug]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Page or API call
+      description: The link to the page, or the API request.
+      placeholder: https://ergoscan.me/tx/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Browser and device (for website problems)
+      placeholder: Firefox 133 on Windows, Safari on iPhone ...
