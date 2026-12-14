@@ -59,7 +59,7 @@ On `/api/v1`, nanoERG and token amounts are JSON numbers, printed exactly past 2
 
 ## Tools
 
-- [ergoscan-js](https://github.com/ergoscan/ergoscan-js): a TypeScript client for the API with no dependencies. It keeps amounts exact, pages through long lists and retries when the API asks it to wait.
+- [ergoscan-js](https://github.com/ergoscan/ergoscan-js) (`npm install ergoscan`): a TypeScript client for the API with no dependencies. It keeps amounts exact, pages through long lists and retries when the API asks it to wait.
 - [skills](https://github.com/ergoscan/skills): Agent Skills that let an AI agent explain a transaction, describe an address or trace funds, with a link for every fact. Install with `npx skills add ergoscan/skills`.
 
 ## Report a problem
