@@ -1,9 +1,6 @@
-<p align="center"><img src="brand/ergoscan-icon.svg" width="72" height="72" alt="ErgoScan"></p>
-
-<h1 align="center">ErgoScan</h1>
+<p align="center"><img src="brand/banner.png" alt="ErgoScan, an independent explorer for the Ergo blockchain" width="100%"></p>
 
 <p align="center">
-An independent explorer for the Ergo blockchain.<br>
 <a href="https://ergoscan.me">ergoscan.me</a> ·
 <a href="https://api.ergoscan.me/docs">API docs</a> ·
 <a href="https://x.com/ergoscan_me">X</a>
