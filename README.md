@@ -23,7 +23,7 @@ Base URL: `https://api.ergoscan.me`. No key is needed, and CORS is open to every
 | --- | --- |
 | `/api/v1` | Explorer API paths and response shape. A wallet or app can point its explorer host at `api.ergoscan.me`. |
 | `/api/v0` | The older v0 Explorer API paths. |
-| `/v1` | ErgoScan's own shape: amounts as decimal strings, streams as JSON arrays. |
+| `/v1` | ErgoScan's own shape: most amounts as decimal strings, a plain-words summary on transactions, streams as JSON arrays. |
 
 - Interactive docs: https://api.ergoscan.me/docs
 - OpenAPI spec: https://api.ergoscan.me/openapi.json
@@ -56,6 +56,11 @@ curl -s https://api.ergoscan.me/api/v1/addresses/<address>/balance/confirmed
 ```
 
 On `/api/v1`, nanoERG and token amounts are JSON numbers, printed exactly past 2^53. Read them with a big-number JSON parser, or use `/v1`, which returns them as strings. More in [`examples/`](examples/).
+
+## Tools
+
+- [ergoscan-js](https://github.com/ergoscan/ergoscan-js): a TypeScript client for the API with no dependencies. It keeps amounts exact, pages through long lists and retries when the API asks it to wait.
+- [skills](https://github.com/ergoscan/skills): Agent Skills that let an AI agent explain a transaction, describe an address or trace funds, with a link for every fact. Install with `npx skills add ergoscan/skills`.
 
 ## Report a problem
 
