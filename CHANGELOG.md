@@ -3,6 +3,7 @@
 Notable changes on ergoscan.me and api.ergoscan.me, newest first.
 
 ## December 2026
+- MCP server for AI apps: add `https://mcp.ergoscan.me` to Grok, Claude, ChatGPT or Cursor ([ergoscan/mcp](https://github.com/ergoscan/mcp)).
 - Times in lists and on transaction pages now show their time zone (UTC, UTC+3 …).
 - A block without a reward transaction credits the miner with the fees only.
 - Tokens sorted by holders follow the holder count shown on the page.

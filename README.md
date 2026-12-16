@@ -3,6 +3,7 @@
 <p align="center">
 <a href="https://ergoscan.me">ergoscan.me</a> ·
 <a href="https://api.ergoscan.me/docs">API docs</a> ·
+<a href="https://mcp.ergoscan.me">MCP for AI apps</a> ·
 <a href="https://x.com/ergoscan_me">X</a>
 </p>
 
@@ -57,8 +58,13 @@ curl -s https://api.ergoscan.me/api/v1/addresses/<address>/balance/confirmed
 
 On `/api/v1`, nanoERG and token amounts are JSON numbers, printed exactly past 2^53. Read them with a big-number JSON parser, or use `/v1`, which returns them as strings. More in [`examples/`](examples/).
 
+## AI apps
+
+Add `https://mcp.ergoscan.me` to Grok, Claude, ChatGPT, Cursor or any app that takes an MCP server by URL, and ask about Ergo in plain words: what a transaction did, who owns an address, where the money went, which token is the real one. Nothing to install, no key. How to connect: [mcp.ergoscan.me](https://mcp.ergoscan.me). Code and the npm package: [ergoscan/mcp](https://github.com/ergoscan/mcp).
+
 ## Tools
 
+- [mcp](https://github.com/ergoscan/mcp) (`npx -y ergoscan-mcp`): the MCP server behind mcp.ergoscan.me, 12 read-only tools, to run yourself.
 - [ergoscan-js](https://github.com/ergoscan/ergoscan-js) (`npm install ergoscan`): a TypeScript client for the API with no dependencies. It keeps amounts exact, pages through long lists and retries when the API asks it to wait.
 - [skills](https://github.com/ergoscan/skills): Agent Skills that let an AI agent explain a transaction, describe an address or trace funds, with a link for every fact. Install with `npx skills add ergoscan/skills`.
 
