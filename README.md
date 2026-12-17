@@ -62,6 +62,8 @@ On `/api/v1`, nanoERG and token amounts are JSON numbers, printed exactly past 2
 
 Add `https://mcp.ergoscan.me` to Grok, Claude, ChatGPT, Cursor or any app that takes an MCP server by URL, and ask about Ergo in plain words: what a transaction did, who owns an address, where the money went, which token is the real one, who holds a token, what moves in DeFi, on the price oracles and over the Rosen bridge. Nothing to install, no key. How to connect: [mcp.ergoscan.me](https://mcp.ergoscan.me). Code and the npm package: [ergoscan/mcp](https://github.com/ergoscan/mcp).
 
+On ergoscan.me, address, transaction, token and block pages have an «Ask your AI» button. It gives you a ready question with the full id to paste into your AI app, lists what the app will read through the MCP server, and has the one-click links to connect it.
+
 ## Tools
 
 - [mcp](https://github.com/ergoscan/mcp) (`npx -y ergoscan-mcp`): the MCP server behind mcp.ergoscan.me, 16 read-only tools and 4 prompts, to run yourself.
