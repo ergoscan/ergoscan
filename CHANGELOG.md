@@ -3,6 +3,8 @@
 Notable changes on ergoscan.me and api.ergoscan.me, newest first.
 
 ## December 2026
+- API: address transactions with `fromHeight` / `toHeight` add `totalExact: false` when `total` is only an upper bound (the whole history: counting a wide window on a busy address is too slow).
+- NFT pictures, the DeFi and statistics pages and NFT collections open without waiting for a refresh.
 - MCP server for AI apps: add `https://mcp.ergoscan.me` to Grok, Claude, ChatGPT or Cursor ([ergoscan/mcp](https://github.com/ergoscan/mcp)).
 - Times in lists and on transaction pages now show their time zone (UTC, UTC+3 …).
 - A block without a reward transaction credits the miner with the fees only.
