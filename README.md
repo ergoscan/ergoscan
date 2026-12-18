@@ -66,7 +66,7 @@ On ergoscan.me, address, transaction, token and block pages have an «Ask your A
 
 ## Tools
 
-- [mcp](https://github.com/ergoscan/mcp) (`npx -y ergoscan-mcp`): the MCP server behind mcp.ergoscan.me, 24 read-only tools with typed results, cards for apps with MCP Apps, and 4 prompts, to run yourself.
+- [mcp](https://github.com/ergoscan/mcp) (`npx -y ergoscan-mcp`): the MCP server behind mcp.ergoscan.me, 26 tools (all read-only except `report_problem`) with typed results, cards for apps with MCP Apps, and 4 prompts, to run yourself.
 - [ergoscan-js](https://github.com/ergoscan/ergoscan-js) (`npm install ergoscan`): a TypeScript client for the API with no dependencies. It keeps amounts exact, pages through long lists and retries when the API asks it to wait.
 - [skills](https://github.com/ergoscan/skills): Agent Skills that let an AI agent explain a transaction, describe an address or trace funds, with a link for every fact. Install with `npx skills add ergoscan/skills`.
 
