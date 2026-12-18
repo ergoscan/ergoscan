@@ -3,6 +3,8 @@
 Notable changes on ergoscan.me and api.ergoscan.me, newest first.
 
 ## December 2026
+- API: `/api/v1/tokens?query=` searches tokens by name, as `/api/v1/tokens/search` (the list used to ignore the word).
+- MCP server 0.8.0: who an address deals with, links between several addresses, and address history filtered by direction, counterparty, amount or token.
 - API: address transactions with `fromHeight` / `toHeight` add `totalExact: false` when `total` is only an upper bound (the whole history: counting a wide window on a busy address is too slow).
 - NFT pictures, the DeFi and statistics pages and NFT collections open without waiting for a refresh.
 - MCP server for AI apps: add `https://mcp.ergoscan.me` to Grok, Claude, ChatGPT or Cursor ([ergoscan/mcp](https://github.com/ergoscan/mcp)).
